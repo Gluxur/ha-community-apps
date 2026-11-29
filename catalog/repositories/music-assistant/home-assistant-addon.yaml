@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-15'
   commit: 96cb972985a9620ce39f10dff118e293f7ab6c39
 scan:
-  commit: b5943217d5590fab979a152b037725e482155736
-  at: '2026-11-28T11:56:07Z'
+  commit: a80edd9ab6ff6b83a4f928d10c71cf9d6f11d704
+  at: '2026-11-29T12:01:05Z'
   apps:
   - path: local_audio
     slug: local_audio
@@ -51,7 +51,7 @@ scan:
     slug: music_assistant_beta
     name: Music Assistant (BETA)
     description: BETA version of the Music Assistant Server.
-    version: 2.11.0b11
+    version: 2.11.0b12
     arch:
     - amd64
     - aarch64
@@ -71,7 +71,7 @@ scan:
     slug: music_assistant_dev
     name: Music Assistant DEV SERVER
     description: Development App for Music Assistant. For developers only.
-    version: 2.11.0.dev2026112803
+    version: 2.11.0.dev2026112903
     arch:
     - amd64
     - aarch64
@@ -94,7 +94,7 @@ scan:
       to keep up with the latest bleeding edge development of Music Assistant! Use
       it at your own risk, it might not be recommended for daily/production use because
       it can be unstable.
-    version: 2.11.0.dev2026112803
+    version: 2.11.0.dev2026112903
     arch:
     - amd64
     - aarch64
