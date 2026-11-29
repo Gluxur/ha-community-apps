@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-20'
   commit: 9c187ef86a98abb54239a9f6b1ed38d3b0da4abe
 scan:
-  commit: fb78d2a1e25e2de918e7c5fa49faa811ae4aed20
-  at: '2026-11-28T11:24:35Z'
+  commit: f8d5b5aa7f40aef36731ef31fcd942480815d2d9
+  at: '2026-11-29T11:33:25Z'
   apps:
   - path: esphome
     slug: esphome
@@ -52,7 +52,7 @@ scan:
     slug: esphome-dev
     name: ESPHome Device Builder (dev)
     description: Development version of ESPHome Device Builder
-    version: 2026.12.0-dev20261128
+    version: 2026.12.0-dev20261129
     arch:
     - amd64
     - aarch64
