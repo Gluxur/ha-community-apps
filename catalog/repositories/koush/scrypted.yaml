@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-20'
   commit: 568b18e7aa679f8d4d565b1d5b5e1546680909e5
 scan:
-  commit: aaffacbbce1620d11e7f241032fdd8fb7b3b029d
-  at: '2026-11-30T13:31:28Z'
+  commit: 626ece7a632c675597b84ed2f2ba14a122070d90
+  at: '2026-12-01T20:39:14Z'
   apps:
   - path: install
     slug: scrypted
