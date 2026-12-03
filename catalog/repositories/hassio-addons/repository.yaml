@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-15'
   commit: c7657fd01bc83dc2bcdab219d5c5fe04e77ede71
 scan:
-  commit: 0b5aea9eef575b632136a69089e57d0cdc066a44
-  at: '2026-11-26T13:12:44Z'
+  commit: 8f6edd7051eeec606c0ae1f909a5bf3ccf1af9d1
+  at: '2026-12-03T02:07:50Z'
   apps:
   - path: actual-budget
     slug: actual-budget
@@ -518,7 +518,7 @@ scan:
     slug: nginxproxymanager
     name: Nginx Proxy Manager
     description: Manage Nginx proxy hosts with a simple, powerful interface
-    version: 4.1.1
+    version: 4.2.0
     arch:
     - aarch64
     - amd64
@@ -625,7 +625,7 @@ scan:
     slug: plex
     name: Plex Media Server
     description: Recorded media, live TV, online news, and podcasts ready to stream.
-    version: 4.1.3
+    version: 4.1.4
     arch:
     - aarch64
     - amd64
@@ -968,7 +968,7 @@ scan:
     slug: uptime-kuma
     name: Uptime Kuma
     description: It is a self-hosted monitoring tool like "Uptime Robot"
-    version: 0.19.7
+    version: 0.19.8
     arch:
     - aarch64
     - amd64
