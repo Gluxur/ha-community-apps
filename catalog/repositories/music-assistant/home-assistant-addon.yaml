@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-15'
   commit: 96cb972985a9620ce39f10dff118e293f7ab6c39
 scan:
-  commit: 05f4f86549b65fe3b09903fa2e40cbc446618f74
-  at: '2026-12-01T20:57:02Z'
+  commit: cde61e18d3625711bf5b500419b8aa8d72f7b108
+  at: '2026-12-03T02:29:48Z'
   apps:
   - path: local_audio
     slug: local_audio
@@ -30,7 +30,7 @@ scan:
     name: Music Assistant
     description: The Music Assistant server is a free, opensource Media library manager
       that connects to your streaming services and a wide range of connected speakers.
-    version: 2.10.14
+    version: 2.10.15
     arch:
     - amd64
     - aarch64
@@ -71,7 +71,7 @@ scan:
     slug: music_assistant_dev
     name: Music Assistant DEV SERVER
     description: Development App for Music Assistant. For developers only.
-    version: 2.11.0.dev2026120103
+    version: 2.11.0.dev2026120203
     arch:
     - amd64
     - aarch64
@@ -94,7 +94,7 @@ scan:
       to keep up with the latest bleeding edge development of Music Assistant! Use
       it at your own risk, it might not be recommended for daily/production use because
       it can be unstable.
-    version: 2.11.0.dev2026120103
+    version: 2.11.0.dev2026120203
     arch:
     - amd64
     - aarch64
