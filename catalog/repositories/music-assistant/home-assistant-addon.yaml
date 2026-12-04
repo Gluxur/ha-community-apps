@@ -1,6 +1,6 @@
 repository: music-assistant/home-assistant-addon
 added_by: catalog
-status: approved
+status: flagged
 reviewed:
   by: Gluxur
   at: '2026-11-15'
@@ -95,6 +95,143 @@ scan:
       it at your own risk, it might not be recommended for daily/production use because
       it can be unstable.
     version: 2.11.0.dev2026120203
+    arch:
+    - amd64
+    - aarch64
+    image: prebuilt
+    permissions:
+    - hassio_api
+    - hassio_role:manager
+    - homeassistant_api
+    - host_network
+    - map_rw:media
+    risk: high
+    domains:
+    - music-assistant.io
+    error: null
+    dynamic: started
+  - path: netease_cloud_music_api
+    slug: netease_cloud_music_api
+    name: NetEase Cloud Music API
+    description: NetEase Cloud Music API service for Music Assistant.
+    version: 0.1.1
+    arch:
+    - aarch64
+    - amd64
+    image: source
+    permissions: []
+    risk: low
+    domains:
+    - interface.music.163.com
+    - registry.npmjs.org
+    error: null
+    dynamic: started
+  - path: ytm_po_token_generator
+    slug: ytm_po_token_generator
+    name: YT Music PO Token Generator
+    description: An HA App wrapper for the BgUtils POT Provider that can generate
+      PO tokens for Youtube Music.
+    version: 2.0.2
+    arch:
+    - amd64
+    - aarch64
+    image: prebuilt
+    permissions: []
+    risk: medium
+    domains: []
+    error: null
+    dynamic: started
+pending_scan:
+  commit: ed04469e9fbfd960f4f14654bfadde6bb5acb8f3
+  at: '2026-12-04T04:43:42Z'
+  apps:
+  - path: local_audio
+    slug: local_audio
+    name: Local Audio
+    description: Turns this Home Assistant system into a synchronized Sendspin player
+      for Music Assistant, playing to speakers or a USB DAC attached to it.
+    version: 0.3.3
+    arch:
+    - amd64
+    - aarch64
+    image: prebuilt
+    permissions:
+    - host_network
+    - map_rw:app_config
+    risk: medium
+    domains: []
+    error: null
+    dynamic: failed
+  - path: music_assistant
+    slug: music_assistant
+    name: Music Assistant
+    description: The Music Assistant server is a free, opensource Media library manager
+      that connects to your streaming services and a wide range of connected speakers.
+    version: 2.10.15
+    arch:
+    - amd64
+    - aarch64
+    image: prebuilt
+    permissions:
+    - hassio_api
+    - hassio_role:manager
+    - homeassistant_api
+    - host_network
+    - map_rw:media
+    - privileged
+    risk: high
+    domains:
+    - music-assistant.io
+    error: null
+    dynamic: started
+  - path: music_assistant_beta
+    slug: music_assistant_beta
+    name: Music Assistant (BETA)
+    description: BETA version of the Music Assistant Server.
+    version: 2.11.0rc1
+    arch:
+    - amd64
+    - aarch64
+    image: prebuilt
+    permissions:
+    - hassio_api
+    - hassio_role:manager
+    - homeassistant_api
+    - host_network
+    - map_rw:media
+    risk: high
+    domains:
+    - music-assistant.io
+    error: null
+    dynamic: started
+  - path: music_assistant_dev
+    slug: music_assistant_dev
+    name: Music Assistant DEV SERVER
+    description: Development App for Music Assistant. For developers only.
+    version: 2.11.0.dev2026120403
+    arch:
+    - amd64
+    - aarch64
+    image: source
+    permissions:
+    - hassio_api
+    - hassio_role:manager
+    - homeassistant_api
+    - host_network
+    - map_rw:media
+    risk: high
+    domains:
+    - music-assistant.io
+    error: null
+    dynamic: failed
+  - path: music_assistant_nightly
+    slug: music_assistant_nightly
+    name: Music Assistant (NIGHTLY)
+    description: NIGHTLY version of Music Assistant. Install this version if you want
+      to keep up with the latest bleeding edge development of Music Assistant! Use
+      it at your own risk, it might not be recommended for daily/production use because
+      it can be unstable.
+    version: 2.11.0.dev2026120403
     arch:
     - amd64
     - aarch64
