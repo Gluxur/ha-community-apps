@@ -6,14 +6,14 @@ reviewed:
   at: '2026-11-20'
   commit: 8c2a6c5a196b99b27b08f7138c4a742b07731689
 scan:
-  commit: f8a2cbd5fd833914335cf75967245e76d99f4c52
-  at: '2026-11-28T11:38:05Z'
+  commit: 21b7d8440ef1b069b15786f5c8b9e58284ccfb1c
+  at: '2026-12-05T12:07:56Z'
   apps:
   - path: .
     slug: matterbridge
     name: Matterbridge
     description: Matterbridge Home Assistant Application
-    version: 2026.11.4
+    version: 2026.12.1
     arch:
     - amd64
     - aarch64
