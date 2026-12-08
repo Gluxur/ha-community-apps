@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-15'
   commit: 94aede424129fa273ac54086600e9a02b0626d83
 scan:
-  commit: 9fdcf3ea4f4fb82b45d7f25b8c0fcda79265969a
-  at: '2026-11-18T11:12:41Z'
+  commit: 757aff499f16540fe40dad94b2edea2fa0534649
+  at: '2026-12-08T13:59:15Z'
   apps:
   - path: RPiMySensor
     slug: rpi-mysensor-gw
@@ -91,7 +91,7 @@ scan:
     slug: sambanas2
     name: Samba NAS2
     description: Expose Home Assistant disc with SMB/CIFS
-    version: 2026.10.1
+    version: 2026.12.0
     arch:
     - aarch64
     - amd64
