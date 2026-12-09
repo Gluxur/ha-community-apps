@@ -6,15 +6,15 @@ reviewed:
   at: '2026-11-20'
   commit: 568b18e7aa679f8d4d565b1d5b5e1546680909e5
 scan:
-  commit: f3ebb73185264c0055bb8173d36910f49bc82083
-  at: '2026-12-08T14:10:07Z'
+  commit: e38a0ea11d596986953c7f9f417c528f53af15db
+  at: '2026-12-09T16:08:43Z'
   apps:
   - path: install
     slug: scrypted
     name: Scrypted
     description: Scrypted is a high performance home video integration and automation
       platform
-    version: v0.147.0-noble-full
+    version: v0.150.0-noble-full
     arch:
     - amd64
     - aarch64
@@ -47,7 +47,6 @@ scan:
     - nodejs.org
     - nvidia.github.io
     - packagecloud.io
-    - registry.npmjs.org
     - repo.radeon.com
     - repositories.intel.com
     - wiki.nftables.org
