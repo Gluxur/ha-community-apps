@@ -6,15 +6,15 @@ reviewed:
   at: '2026-11-20'
   commit: 9c187ef86a98abb54239a9f6b1ed38d3b0da4abe
 scan:
-  commit: bbab834107adb3c73ba24fffe21eb4be1ba820cf
-  at: '2026-12-10T17:45:38Z'
+  commit: 5180e1f1eba27efac5bac4882f5e160703e88b57
+  at: '2026-12-11T19:02:51Z'
   apps:
   - path: esphome
     slug: esphome
     name: ESPHome Device Builder
     description: Build your own smart home devices using ESPHome, no programming experience
       required
-    version: 2026.11.2
+    version: 2026.11.3
     arch:
     - amd64
     - aarch64
@@ -33,7 +33,7 @@ scan:
     slug: esphome-beta
     name: ESPHome Device Builder (beta)
     description: Beta version of ESPHome Device Builder
-    version: 2026.12.0b2
+    version: 2026.12.0b3
     arch:
     - amd64
     - aarch64
@@ -52,7 +52,7 @@ scan:
     slug: esphome-dev
     name: ESPHome Device Builder (dev)
     description: Development version of ESPHome Device Builder
-    version: 2027.1.0-dev20261210
+    version: 2027.1.0-dev20261211
     arch:
     - amd64
     - aarch64
