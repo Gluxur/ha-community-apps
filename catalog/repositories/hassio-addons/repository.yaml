@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-15'
   commit: c7657fd01bc83dc2bcdab219d5c5fe04e77ede71
 scan:
-  commit: baac5438c9a8d6e97ffcfb299b6f6aace66b954b
-  at: '2026-12-12T18:11:03Z'
+  commit: 9d40e3230df7614ddf64854dd89b9c5ef627d216
+  at: '2026-12-13T17:32:13Z'
   apps:
   - path: actual-budget
     slug: actual-budget
@@ -844,7 +844,7 @@ scan:
     slug: tailscale
     name: Tailscale
     description: Zero config VPN for building secure networks
-    version: 0.31.1
+    version: 0.32.0
     arch:
     - aarch64
     - amd64
