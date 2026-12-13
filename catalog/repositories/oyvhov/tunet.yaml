@@ -6,14 +6,14 @@ reviewed:
   at: '2026-11-20'
   commit: bf564f8be8e456ba9a60edb5a3ced47eb6b397cf
 scan:
-  commit: bf564f8be8e456ba9a60edb5a3ced47eb6b397cf
-  at: '2026-11-20T21:24:20Z'
+  commit: 82de73162d3b31cc4a809e03fca1c90aae4d5ad5
+  at: '2026-12-13T17:36:12Z'
   apps:
   - path: hassio-addon
     slug: tunet
     name: Tunet
     description: A modern, responsive dashboard for Home Assistant
-    version: 2.1.0
+    version: 2.2.0
     arch:
     - aarch64
     - amd64
