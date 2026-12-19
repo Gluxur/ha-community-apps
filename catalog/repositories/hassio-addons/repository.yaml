@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-15'
   commit: c7657fd01bc83dc2bcdab219d5c5fe04e77ede71
 scan:
-  commit: e9b09585f62e646f452ae78bd425481f97c6e9bd
-  at: '2026-12-16T14:26:41Z'
+  commit: 3f08421ff5e7328f5648a1340cb63107f895ac25
+  at: '2026-12-19T09:21:46Z'
   apps:
   - path: actual-budget
     slug: actual-budget
@@ -275,7 +275,7 @@ scan:
     slug: ftp
     name: FTP
     description: A secure and fast FTP server for Home Assistant
-    version: 7.0.0
+    version: 7.1.0
     arch:
     - aarch64
     - amd64
