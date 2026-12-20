@@ -6,8 +6,8 @@ reviewed:
   at: '2026-11-20'
   commit: 8e29a75256f8ecbac47bde0c257b30a0dfaee0d5
 scan:
-  commit: 78e292b4166d26a8a28d78802a5e6db334c407b2
-  at: '2026-12-19T09:01:49Z'
+  commit: 2984a6db4e93744215e68371885ed92525cbff4a
+  at: '2026-12-20T09:07:39Z'
   apps:
   - path: evcc
     slug: evcc
@@ -33,7 +33,7 @@ scan:
     slug: evcc-nightly
     name: evcc (nightly)
     description: Nightly build. smart charging | open source energy management
-    version: nightly.20261218-8465c22
+    version: nightly.20261220-85dc012
     arch:
     - aarch64
     - amd64
